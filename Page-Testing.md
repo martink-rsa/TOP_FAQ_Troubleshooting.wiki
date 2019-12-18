@@ -6,15 +6,17 @@ Anchor link test filler information.
 
 ## 2. Image linking:
 
-Straight link:
+**Straight link:**
 
 `[[test-image.png|alt=Test-Image]]`
-[[test-image.png|alt=Test-Image]]
 
-`[[test-image.png|alt=Test-Image]]`
+[[test-image.png|alt=test-image]]
+
+`[[test-image.png|alt=Test Image]]`
+
 [[test-image.png|alt=Test Image]]
 
-Mardown linking:
+**Mardown linking:**
 
 `![Test image](test-image.png)`
 
