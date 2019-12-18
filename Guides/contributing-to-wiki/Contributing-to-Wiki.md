@@ -38,25 +38,25 @@ The file at `/Guides/contributing-to-wiki/Contributing-to-Wiki.md` would be link
 
 ## Anchor Linking
 
-[Anchor link to another page](Guest-Additions#2-Anchor-test)
+You can anchor link to any titles, but the title must be in lowercase when being linked. Characters such as a colon must be omitted and spaces must be substituted with hyphens `-`.
 
----
-
-You can anchor link to any titles, but the title must be in lowercase when being linked. Characters such as a colon must be omitted.
-
-_Example:_
+**Anchor to normal title:**
 
 The link to the anchor:
 
-`[Link to Anchor](#this-is-an-anchor)`
+`[Link to Anchor](#this-is-a-title-anchor)`
 
 The anchor that is being linked to:
 
-`## This is an Anchor:`
+`## This is a Title Anchor:`
 
-If you title is a numbered item, you would include the number from the title and then add a hyphen where the space character would be.
+**Anchor to numbered title:**
 
-**Example:**
+If you title is a numbered item, then you would:
+
+1. Include the number from the title;
+2. Omit the period (`.`);
+3. Add a hyphen where the space character would be.
 
 The link to the anchor:
 
@@ -65,6 +65,20 @@ The link to the anchor:
 The anchor that is being linked to:
 
 `## 1. This is a Numbered Anchor:`
+
+**Linking to an anchor link on another page:**
+
+If you are anchoring to a title on another page, then you would:
+
+1. Add the page being linked to;
+2. Add the hash sign `#`;
+3. Add the title you are linking to, using hyphens `-` to substitute spaces.
+
+`[Anchor link to another page](Contributing-to-Wiki#Anchor-linking)`
+
+Include the number if the title is a numbered item:
+
+`[Anchor link to another page](Contributing-to-Wiki#1-Anchor-linking)`
 
 ## Adding an Image:
 
