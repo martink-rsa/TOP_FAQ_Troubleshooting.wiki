@@ -4,6 +4,8 @@ The GitHub Wiki will use the name of the markdown file as the title of the page.
 
 Filename `This-is-a-Guide.md` will result in the title `This is a Guide`.
 
+Ensure that you do NOT create a duplicate filename of an existing file when naming your markdown file. A GitHub MediaWiki entry will resolve from the `/wiki` root irrespective of the file being in a nested directory therefore the name of a file can only exist once.
+
 Do NOT use the following characters in your filenames: `\ / : * ? " < > |`
 
 ## Adding a Link:
