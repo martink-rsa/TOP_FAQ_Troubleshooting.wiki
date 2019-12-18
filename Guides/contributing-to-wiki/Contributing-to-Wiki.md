@@ -103,6 +103,14 @@ The `alt` code is added by appending `|alt=` to the end of the filename e.g.
 
 `[[new-image.png|alt=New Image]]`
 
+**Linking to an image from /images/**
+
+Use a relative path from the room of the Wiki:
+
+`![Xubuntu Menu Button](./images/xubuntu-home-small.png)`
+
+![Xubuntu Menu Button](./images/xubuntu-home-small.png)
+
 ## Adding Tables:
 
 Github has already prepared a thorough guide on tables that can be found here: [Organizing information with tables](https://help.github.com/en/github/writing-on-github/organizing-information-with-tables)
