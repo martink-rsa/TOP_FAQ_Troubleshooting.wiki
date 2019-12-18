@@ -24,7 +24,7 @@ The page you are currently on, `/wiki/Guides/contributing-to-wiki/Contributing-t
 
 | Code                                            | Result                 |
 | ----------------------------------------------- | ---------------------- |
-| `[[Contributing to Wiki|Contributing-to-Wiki]]` | [[Contributing to Wiki | Contributing-to-Wiki]] |
+| `[[Contributing to Wiki|Contributing-to-Wiki]]` | [[Contributing to Wiki|Contributing-to-Wiki]] |
 
 `[[Contributing to Wiki|Contributing-to-Wiki]]`
 
