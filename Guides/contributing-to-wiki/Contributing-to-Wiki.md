@@ -4,7 +4,7 @@ The GitHub Wiki will use the name of the markdown file as the title of the page.
 
 Filename `This-is-a-Guide.md` will result in the title `This is a Guide`.
 
-**No duplicate filenames for pages:** Ensure that you do NOT create a duplicate filename of an existing file when naming your markdown file. A GitHub MediaWiki entry will resolve from the `/wiki` root irrespective of the file being in a nested directory therefore the name of a file can only exist once.
+**No duplicate filenames for pages:** Ensure that you do NOT create a duplicate filename of an existing file when naming your markdown file. A GitHub MediaWiki entry will resolve from the `/wiki` root irrespective of the file being in a nested directory therefore the name of a file should only exist once.
 
 **Invalid characters**: Do NOT use the following characters in your filenames: `\ / : * ? " < > |`
 
@@ -20,7 +20,7 @@ The file at `/Guides/contributing-to-wiki/Contributing-to-Wiki.md` will be avail
 
 As pages are resolved to the `/wiki/` directory, you simply use the page title of the Wiki page you are linking to. Do not include the markdown extension (.md) as you are not trying to link to a file directly. e.g.
 
-The page you are currently on, '/wiki/Guides/contributing-to-wiki/Contributing-to-Wiki.md`, would be linked as follows:
+The page you are currently on, `/wiki/Guides/contributing-to-wiki/Contributing-to-Wiki.md`, would be linked as follows:
 
 `[[Contributing to Wiki|Contributing-to-Wiki]]`
 
@@ -32,7 +32,11 @@ Markdown requires you to include the path of the page you are linking to e.g.
 
 The file at `/Guides/contributing-to-wiki/Contributing-to-Wiki.md` will need to contain the full path for it to link correctly.
 
+`[Contributing to Wiki](./Guides/contributing-to-wiki/Contributing-to-Wiki)`
+
 [Contributing to Wiki](./Guides/contributing-to-wiki/Contributing-to-Wiki)
+
+[Contributing to Wiki](./Contributing-to-Wiki)
 
 ## Anchor Linking
 
@@ -62,16 +66,6 @@ The anchor that is being linked to:
 
 ## Adding an Image:
 
-**Wiki format:**
-
-Add your image to the Wiki folder, then you can link it within double square brackets:
-
-`[[new-image.png]]`
-
-The `alt` code is added by appending `|alt=` to the end of the filename e.g.
-
-`[[new-image.png|alt=New Image]]`
-
 **Markdown format:**
 
 Add your image to the Wiki folder, then you can link to it using the markdown format e.g.
@@ -81,3 +75,13 @@ Add your image to the Wiki folder, then you can link to it using the markdown fo
 or
 
 `![New image](./new-image.png)`
+
+**MediaWiki format:**
+
+Add your image to the Wiki folder, then you can link it within double square brackets:
+
+`[[new-image.png]]`
+
+The `alt` code is added by appending `|alt=` to the end of the filename e.g.
+
+`[[new-image.png|alt=New Image]]`
