@@ -1,7 +1,8 @@
 ## Link Testing:
 
-[[Home|Home.md]]
-[[Guest Additions|Guest-Additions.md]]
+[[Home|Home]]
+
+[[Guest Additions|/web-development-101/guest-additions/Guest-Additions.md]]
 
 ## 2. Image linking:
 
