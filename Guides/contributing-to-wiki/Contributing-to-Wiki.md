@@ -102,3 +102,7 @@ Add your image to the Wiki folder, then you can link it within double square bra
 The `alt` code is added by appending `|alt=` to the end of the filename e.g.
 
 `[[new-image.png|alt=New Image]]`
+
+## Adding Tables:
+
+Github has already prepared a thorough guide on tables that can be found here: [Organizing information with tables](https://help.github.com/en/github/writing-on-github/organizing-information-with-tables)
