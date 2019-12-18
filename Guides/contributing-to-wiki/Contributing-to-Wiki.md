@@ -28,17 +28,19 @@ The page you are currently on, `/wiki/Guides/contributing-to-wiki/Contributing-t
 
 **Markdown**
 
-Markdown requires you to include the path of the page you are linking to e.g.
+Link to the Wiki page without including the paths e.g.
 
-The file at `/Guides/contributing-to-wiki/Contributing-to-Wiki.md` will need to contain the full path for it to link correctly.
-
-`[Contributing to Wiki](./Guides/contributing-to-wiki/Contributing-to-Wiki)`
-
-[Contributing to Wiki](./Guides/contributing-to-wiki/Contributing-to-Wiki)
+The file at `/Guides/contributing-to-wiki/Contributing-to-Wiki.md` would be linked as follows:.
 
 [Contributing to Wiki](./Contributing-to-Wiki)
 
+`[Contributing to Wiki](./Contributing-to-Wiki)`
+
 ## Anchor Linking
+
+[Anchor link to another page](Guest-Additions#2-Anchor-test)
+
+---
 
 You can anchor link to any titles, but the title must be in lowercase when being linked. Characters such as a colon must be omitted.
 
