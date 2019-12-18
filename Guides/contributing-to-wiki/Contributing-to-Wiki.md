@@ -22,6 +22,10 @@ As pages are resolved to the `/wiki/` directory, you simply use the page title o
 
 The page you are currently on, `/wiki/Guides/contributing-to-wiki/Contributing-to-Wiki.md`, would be linked as follows:
 
+| Code                                            | Result                 |
+| ----------------------------------------------- | ---------------------- |
+| `[[Contributing to Wiki|Contributing-to-Wiki]]` | [[Contributing to Wiki | Contributing-to-Wiki]] |
+
 `[[Contributing to Wiki|Contributing-to-Wiki]]`
 
 [[Contributing to Wiki|Contributing-to-Wiki]]
@@ -40,7 +44,7 @@ The file at `/Guides/contributing-to-wiki/Contributing-to-Wiki.md` would be link
 
 You can anchor link to any titles, but the title must be in lowercase when being linked. Characters such as a colon must be omitted and spaces must be substituted with hyphens `-`.
 
-**Anchor to normal title:**
+**Anchor to a normal title:**
 
 The link to the anchor:
 
@@ -50,12 +54,12 @@ The anchor that is being linked to:
 
 `## This is a Title Anchor:`
 
-**Anchor to numbered title:**
+**Anchor to a numbered title:**
 
 If you title is a numbered item, then you would:
 
 1. Include the number from the title;
-2. Omit the period (`.`);
+2. Omit the period `.`;
 3. Add a hyphen where the space character would be.
 
 The link to the anchor:
