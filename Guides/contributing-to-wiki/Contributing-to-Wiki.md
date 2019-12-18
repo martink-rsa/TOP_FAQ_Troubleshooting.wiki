@@ -22,13 +22,13 @@ The anchor that is being linked to:
 
 `## This is an Anchor:`
 
-If you title is a numbered item, you would include the number and the period (.) from the title and then add a hyphen where the space character would be.
+If you title is a numbered item, you would include the number from the title and then add a hyphen where the space character would be.
 
 **Example:**
 
 The link to the anchor:
 
-`[Link to Numbered Anchor](#1.-this-is-a-numbered-anchor)`
+`[Link to Numbered Anchor](#1-this-is-a-numbered-anchor)`
 
 The anchor that is being linked to:
 

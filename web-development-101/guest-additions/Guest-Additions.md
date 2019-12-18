@@ -1,7 +1,7 @@
 # Guest Additions
 
-1. [Anchor test](#1.-anchor-test)
-2. [Anchor test](#2.-anchor-test)
+1. [Anchor test](#1-anchor-test)
+2. [Anchor test](#2-anchor-test)
 
 ## 1. This is a Numbered Anchor:
 
@@ -24,21 +24,21 @@ Straight link:
 Typical .md image linking:
 
 .
+
 .
+
 .
+
 .
+
 .
+
 .
+
 .
+
 .
-.
-.
-.
-.
-.
-.
-.
-.
+
 .
 
 ## 2. Anchor test:
