@@ -2,7 +2,7 @@
 
 [[Home|Home]]
 
-[[Guest Additions|/web-development-101/guest-additions/Guest-Additions.md]]
+[[Guest Additions|/web-development-101/guest-additions/Guest-Additions]]
 
 ## 2. Image linking:
 
