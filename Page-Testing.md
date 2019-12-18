@@ -12,6 +12,8 @@
 
 [[Guest Additions|web-development-101/guest-additions/]]
 
+[[Guest Additions|Guest-Additions]]
+
 **Markdown**
 
 [Guest Additions](./web-development-101/guest-additions/Guest-Additions)
