@@ -12,8 +12,8 @@ Straight link:
 
 Mardown linking:
 
-![Virtual box](guestadditions-0-virtual-box.png)
+![Virtual box](test-image.png)
 
-![Virtual box](/guestadditions-0-virtual-box.png)
+![Virtual box](/test-image.png)
 
-![Virtual box](./guestadditions-0-virtual-box.png)
+![Virtual box](./test-image.png)
