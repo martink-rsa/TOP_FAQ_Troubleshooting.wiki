@@ -22,9 +22,9 @@ As pages are resolved to the `/wiki/` directory, you simply use the page title o
 
 The page you are currently on, `/wiki/Guides/contributing-to-wiki/Contributing-to-Wiki.md`, would be linked as follows:
 
-| Code                                                                | Result                       |
-| ------------------------------------------------------------------- | ---------------------------- |
-| `[[Contributing to Wiki`<code>&#124;</code>`Contributing-to-Wiki]]` | <span>[[Contributing to Wiki | Contributing-to-Wiki]]</span> |
+| Code                                                            | Result                       |
+| --------------------------------------------------------------- | ---------------------------- |
+| <code>[[Contributing to Wiki&#124;Contributing-to-Wiki]]</code> | <span>[[Contributing to Wiki | Contributing-to-Wiki]]</span> |
 
 `[[Contributing to Wiki|Contributing-to-Wiki]]`
 
