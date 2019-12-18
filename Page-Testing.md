@@ -4,6 +4,10 @@
 
 [[Guest Additions|/web-development-101/guest-additions/Guest-Additions]]
 
+[[Guest Additions|/web-development-101/guest-additions/Guest-Additions/]]
+
+[[Guest Additions|/web-development-101/guest-additions/]]
+
 ## 2. Image linking:
 
 **Straight link:**
