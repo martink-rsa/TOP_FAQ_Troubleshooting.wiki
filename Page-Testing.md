@@ -8,7 +8,7 @@ Anchor link test filler information.
 
 Straight link:
 
-[[guestadditions-0-virtual-box.png|alt=Virtual-Box]]
+[[test-image.png|alt=octocat]]
 
 Mardown linking:
 
