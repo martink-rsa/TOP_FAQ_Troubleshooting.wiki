@@ -6,7 +6,7 @@ Filename `This-is-a-Guide.md` will result in the title `This is a Guide`.
 
 ## Adding a Link:
 
-[[Link Text|nameofwikipage]]
+[[Link Text|Guest-Additions.md]]
 
 ## Anchor Linking
 
@@ -36,7 +36,7 @@ The anchor that is being linked to:
 
 ## Adding an Image:
 
-Wiki format:
+**Wiki format:**
 
 Add your image to the Wiki folder, then you can link it within double square brackets:
 
@@ -44,14 +44,14 @@ Add your image to the Wiki folder, then you can link it within double square bra
 
 The `alt` code is added by appending `|alt=` to the end of the filename e.g.
 
-`[[new-image.png|alt=New-Image]]`
+`[[new-image.png|alt=New Image]]`
 
-Markdown format:
+**Markdown format:**
 
 Add your image to the Wiki folder, then you can link to it using the markdown format e.g.
 
-`![Virtual box](test-image.png)`
+`![New Image](new-image.png)`
 
 or
 
-`![Virtual box](./test-image.png)`
+`![New image](./new-image.png)`

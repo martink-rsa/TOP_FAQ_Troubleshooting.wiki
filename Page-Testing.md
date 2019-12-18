@@ -1,8 +1,7 @@
-1. [Anchor test](#1.-anchor-test)
+## Link Testing:
 
-## 1. Anchor test:
-
-Anchor link test filler information.
+[[Home|Home.md]]
+[[Guest Additions|Guest-Additions.md]]
 
 ## 2. Image linking:
 
