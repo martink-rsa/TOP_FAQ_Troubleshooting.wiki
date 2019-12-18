@@ -14,6 +14,16 @@ Look at `Devices` on the left-hand side of the File Manager, look for a name sim
 
 [[guest-additions-iso-fm-eject.png|alt="Eject ISO in File Manager"]]
 
-Note: Do not be concerned if you do see the Guest Additions ISO mounted in the File Manager. Please continue with the steps regardless.
+Note: Do not be concerned if you do see the Guest Additions ISO mounted in the File Manager. Please continue with the steps.
 
 ### 1.2 Unmounting Guest Additions in the VM (Virtual Machine):
+
+Shutdown the VM then open Virtual Box.
+
+Look under Storage and click the filename that appears next to `IDE Secondary Master`. A pop-up window will appear where you should then select `"Remove disk from Virtual Drive"`.
+
+[[guest-additions-vb-unmount.png|alt="Eject ISO in Virtual Box"]]
+
+Once you have unmounted the ISO, it should state `[Optical Drive]: Empty` instead of showing a file name as seen below.
+
+[[guest-additions-vb-unmount.png|alt="Eject ISO in Virtual Box"]]
