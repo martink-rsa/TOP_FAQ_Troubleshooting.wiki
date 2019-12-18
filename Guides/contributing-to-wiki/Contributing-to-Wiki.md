@@ -10,7 +10,29 @@ Do NOT use the following characters in your filenames: `\ / : * ? " < > |`
 
 ## Adding a Link:
 
-[[Link Text|Guest-Additions.md]]
+You can link to another Wiki entry by either using the MediaWiki syntax or markdown:
+
+All of the pages on the GitHub Wiki will be accessed using the filename after the `/wiki/` root regardless of whether the files are nested or not e.g.
+
+The file at `/wiki/Guides/contributing-to-wiki/Contributing-to-Wiki.md` will be available from the URL `/wiki/Contributing-to-Wiki`.
+
+`[[Contributing to Wiki|Contributing-to-Wiki]]`
+
+[[Contributing to Wiki|Contributing-to-Wiki]]
+
+**MediaWiki**
+
+As pages are resolved to the `/wiki/` directory, you simply use the page title of the Wiki page you are linking to e.g.
+
+An .md file called 'Your-Guide.md` contains a newly written guide. You would link to this file as follows:
+
+[[Your Guide|Your-Guide]]
+
+**Markdown**
+
+[Guest Additions](./web-development-101/guest-additions/Guest-Additions)
+
+[[Guest Additions|Guest-Additions.md]]
 
 ## Anchor Linking
 
