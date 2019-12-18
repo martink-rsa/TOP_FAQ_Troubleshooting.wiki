@@ -36,10 +36,22 @@ The anchor that is being linked to:
 
 ## Adding an Image:
 
+Wiki format:
+
 Add your image to the Wiki folder, then you can link it within double square brackets:
 
 `[[new-image.png]]`
 
 The `alt` code is added by appending `|alt=` to the end of the filename e.g.
 
-`[[new-image.png|alt=New Image]]`
+`[[new-image.png|alt=New-Image]]`
+
+Markdown format:
+
+Add your image to the Wiki folder, then you can link to it using the markdown format e.g.
+
+`![Virtual box](test-image.png)`
+
+or
+
+`![Virtual box](./test-image.png)`
