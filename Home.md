@@ -4,6 +4,8 @@ Disclaimer: Please note that this is an unofficial FAQ and Troubleshooting guide
 
 Many of the help requests from the TOP students are reoccurring issues. This FAQ/Troubleshooting guide aims to solve these help requests.
 
+[[Link Text|nameofwikipage]]
+
 Running the Guest Additions installation:
 sudo /media/$USER/VBox*/VBoxLinux*.run: command not found
 or
