@@ -4,6 +4,8 @@ The GitHub Wiki will use the name of the markdown file as the title of the page.
 
 Filename `This-is-a-Guide.md` will result in the title `This is a Guide`.
 
+Do NOT use the following characters in your filenames: `\ / : * ? " < > |`
+
 ## Adding a Link:
 
 [[Link Text|Guest-Additions.md]]

@@ -2,11 +2,19 @@
 
 [[Home|Home]]
 
+**MediaWiki syntax**
+
+[[Guest Additions|web-development-101/guest-additions/Guest-Additions.md]]
+
 [[Guest Additions|web-development-101/guest-additions/Guest-Additions]]
 
 [[Guest Additions|web-development-101/guest-additions/Guest-Additions/]]
 
 [[Guest Additions|web-development-101/guest-additions/]]
+
+**Markdown**
+
+[Guest Additions](./web-development-101/guest-additions/Guest-Additions)
 
 ## 2. Image linking:
 
