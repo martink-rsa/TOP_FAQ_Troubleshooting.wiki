@@ -56,7 +56,7 @@ The Terminal will then look as follows when opened:
 
 In the Terminal that has opened, run these commands one at a time:
 
-**CAUTION!** IT MAY APPEAR THAT YOUR COMPUTER HAS BECOME FROZEN WHEN RUNNING ONE OR SOME OF THE FOLLOWING COMMANDS. DO **NOT** REBOOT YOUR COMPUTER OR VM, PLEASE ALLOW IT TO FINISH. REBOOTING YOUR COMPUTER/VM DURING THESE PROCESSES CAN CORRUPT THE VIRTUAL DISK OF YOUR VM AND THE VM WILL NO LONGER WORK.
+**CAUTION!** IT MAY APPEAR THAT YOUR TERMINAL HAS BECOME FROZEN WHEN RUNNING ONE OR SOME OF THE FOLLOWING COMMANDS. DO **NOT** REBOOT YOUR COMPUTER OR VM, PLEASE ALLOW IT TO FINISH. REBOOTING YOUR COMPUTER/VM DURING THESE PROCESSES CAN CORRUPT THE VIRTUAL DISK OF YOUR VM AND THE VM WILL NO LONGER WORK.
 
 **NOTE:** You will most likely be prompted for your password when running these commands. It may not appear that the Terminal is accepting any input when typing in your password. This is a security precaution of linux. Please continue to type in your password and press `Enter` when done.
 
@@ -70,7 +70,7 @@ In the Terminal that has opened, run these commands one at a time:
 
 Once the commands above have finished, please run the following command in the Terminal that you previously opened. This will install Guest Additions to your Xubuntu OS (Operating System):
 
-**CAUTION!** IT MAY APPEAR THAT YOUR COMPUTER HAS BECOME FROZEN WHEN RUNNING THE FOLLOWING COMMAND. DO **NOT** REBOOT YOUR COMPUTER OR VM, PLEASE ALLOW IT TO FINISH. REBOOTING YOUR COMPUTER/VM DURING THIS PROCESS CAN CORRUPT THE VIRTUAL DISK OF YOUR VM AND THE VM WILL NO LONGER WORK.
+**CAUTION!** IT MAY APPEAR THAT YOUR TERMINAL HAS BECOME FROZEN WHEN RUNNING THE FOLLOWING COMMAND. DO **NOT** REBOOT YOUR COMPUTER OR VM, PLEASE ALLOW IT TO FINISH. REBOOTING YOUR COMPUTER/VM DURING THIS PROCESS CAN CORRUPT THE VIRTUAL DISK OF YOUR VM AND THE VM WILL NO LONGER WORK.
 
 `sudo sh VBoxLinuxAdditions.run`
 
@@ -83,6 +83,8 @@ Your Terminal will similar to below once it begins installing.
 Once Guest Additions has finished installing, you can turn on Copy Pasting between your Host and the VM.
 
 Select `Devices` from the Virtual Box title bar of your VM, navigate into `Shared Clipboard` and select `Bidirectional`.
+
+[[guest-additions-vm-shared-clipboard.png|alt="Enabling Shared Clipboard"]]
 
 ## 6. Reboot your VM:
 
