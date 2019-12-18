@@ -22,20 +22,20 @@ As pages are resolved to the `/wiki/` directory, you simply use the page title o
 
 The page you are currently on, `/wiki/Guides/contributing-to-wiki/Contributing-to-Wiki.md`, would be linked as follows:
 
-| Code                                                            | Result                                             |
-| :-------------------------------------------------------------- | :------------------------------------------------- |
-| <code>[[Contributing to Wiki&#124;Contributing-to-Wiki]]</code> | [[Contributing to Wiki&#124;Contributing-to-Wiki]] |
-| `[[Contributing to Wiki\|Contributing-to-Wiki]]`                | [[Contributing to Wiki\|Contributing-to-Wiki]]     |
+| Code                                             | Result                                         |
+| :----------------------------------------------- | :--------------------------------------------- |
+| `[[Contributing to Wiki\|Contributing-to-Wiki]]` | [[Contributing to Wiki\|Contributing-to-Wiki]] |
 
 **Markdown**
 
 Link to the Wiki page without including the paths e.g.
 
-The file at `/Guides/contributing-to-wiki/Contributing-to-Wiki.md` would be linked as follows:.
+The file at `/Guides/contributing-to-wiki/Contributing-to-Wiki.md` would be linked as follows:
 
-[Contributing to Wiki](./Contributing-to-Wiki)
-
-`[Contributing to Wiki](./Contributing-to-Wiki)`
+| Code                                             | Result                                         |
+| :----------------------------------------------- | :--------------------------------------------- |
+| `[Contributing to Wiki](./Contributing-to-Wiki)` | [Contributing to Wiki](./Contributing-to-Wiki) |
+| `[Contributing to Wiki](Contributing-to-Wiki)`   | [Contributing to Wiki](Contributing-to-Wiki)   |
 
 ## Anchor Linking
 
