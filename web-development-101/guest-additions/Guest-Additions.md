@@ -14,9 +14,7 @@ Open the File Manager in your Xubuntu OS (Operating System) by clicking the Menu
 
 Check under `Devices` on the left-hand side of the File Manager for a device named similar to `VBox_GAs_6.0.14` and click the `Eject` button.
 
-CAPTION TESTING BELOW
-
-[[guest-additions-iso-fm-eject.png|Caption Test|alt="Eject ISO in File Manager"]]
+[[guest-additions-iso-fm-eject.png|alt="Eject ISO in File Manager"]]
 
 **Note:** Do not be concerned if you do not find the Guest Additions ISO mounted in the File Manager. Please continue with the rest of the steps.
 

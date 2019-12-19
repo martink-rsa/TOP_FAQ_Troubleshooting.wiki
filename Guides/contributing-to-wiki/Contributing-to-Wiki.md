@@ -111,8 +111,14 @@ Github has already prepared a thorough guide on tables that can be found here: [
 
 Reusable images are images intended to be reused across multiple pages and are located in the `/images/` directory. Examples of these types of images would be application icons, such as the Home button for Xubuntu. The following is a list of the images available:
 
-| Image                                                 | Filename                                                |
-| ----------------------------------------------------- | ------------------------------------------------------- |
-| ![Xubuntu Menu Button S](./images/Xubuntu-logo-s.png) | `![Xubuntu Menu Button S](./images/Xubuntu-logo-s.png)` |
-| ![Xubuntu Menu Button M](./images/Xubuntu-logo-m.png) | `![Xubuntu Menu Button M](./images/Xubuntu-logo-m.png)` |
-| ![Xubuntu Menu Button L](./images/Xubuntu-logo-l.png) | `![Xubuntu Menu Button L](./images/Xubuntu-logo-l.png)` |
+| Image                                                             | Filename                                                            |
+| ----------------------------------------------------------------- | ------------------------------------------------------------------- |
+| ![Utilities File Manager S](./images/Utilities-FileManager-s.png) | `![Utilities File Manager S](./images/Utilities-FileManager-s.png)` |
+| ![Utilities File Manager M](./images/Utilities-FileManager-m.png) | `![Utilities File Manager M](./images/Utilities-FileManager-m.png)` |
+| ![Utilities File Manager L](./images/Utilities-FileManager-l.png) | `![Utilities File Manager L](./images/Utilities-FileManager-l.png)` |
+| ![Utilities Terminal S](./images/Utilities-Terminal-s.png)        | `![Utilities Terminal S](./images/Utilities-Terminal-s.png)`        |
+| ![Utilities Terminal M](./images/Utilities-Terminal-m.png)        | `![Utilities Terminal M](./images/Utilities-Terminal-m.png)`        |
+| ![Utilities Terminal L](./images/Utilities-Terminal-l.png)        | `![Utilities Terminal L](./images/Utilities-Terminal-l.png)`        |
+| ![Xubuntu Logo S](./images/Xubuntu-Logo-s.png)                    | `![Xubuntu Logo S](./images/Xubuntu-Logo-s.png)`                    |
+| ![Xubuntu Logo M](./images/Xubuntu-Logo-m.png)                    | `![Xubuntu Logo M](./images/Xubuntu-Logo-m.png)`                    |
+| ![Xubuntu Logo L](./images/Xubuntu-Logo-l.png)                    | `![Xubuntu Logo L](./images/Xubuntu-Logo-l.png)`                    |
