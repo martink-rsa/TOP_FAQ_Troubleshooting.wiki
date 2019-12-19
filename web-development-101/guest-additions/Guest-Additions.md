@@ -86,7 +86,7 @@ Your Terminal will look similar to the image below once it begins installing.
 
 [[guest-additions-vm-gas-installing.png|alt="Guest Additions installing"]]
 
-## 5. Turn on Shared Clipboard between the Host OS and your VM:
+## 6. Turn on Shared Clipboard between the Host OS and your VM:
 
 Once Guest Additions has finished installing, you can turn on Copy Pasting between your Host OS and the VM.
 
@@ -94,6 +94,6 @@ Select `Devices` from the Virtual Box title bar of your VM, navigate into `Share
 
 [[guest-additions-vm-shared-clipboard.png|alt="Enabling Shared Clipboard"]]
 
-## 6. Reboot your VM:
+## 7. Reboot your VM:
 
 You are now free to reboot your VM. Once it has rebooted you are done with the Guest Additions installation procedure.
