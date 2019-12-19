@@ -1,16 +1,17 @@
 Please ensure that you follow all of the steps.
 
-**CAUTION!** IT MAY APPEAR THAT YOUR TERMINAL HAS BECOME FROZEN WHEN RUNNING ONE OR SOME OF THE FOLLOWING COMMANDS THAT WILL FOLLOW. DO **NOT** CLOSE THE TERMINAL OR REBOOT YOUR COMPUTER/VM WHILE THESE COMMANDS ARE RUNNING, PLEASE ALLOW THEM TO FINISH. STOPPING THESE INSTALLATION PROCEDURES WHILE THEY ARE TAKING PLACE CAN CORRUPT THE VIRTUAL DISK OF YOUR VM AND ULTIMATELY PREVENT IT FROM WORKING AND/OR BOOTING UP AGAIN.
+**CAUTION!** It may appear that your terminal has become frozen/stalled when running one or more of the following commands in this guide. Do **NOT** close the Terminal or reboot your computer/VM while these commands are running. Please allow them to finish. Stopping these installation procedures while they are taking place can result in the virtual disk of your VM becoming corrupted which will lead to the VM no longer working and/or booting up.
 
 ## 1. Unmount the Guest Additions ISO in both the VM (Virtual Machine) and Virtual Box
 
-Unmount the Guest Additions ISO from the VM **and** Virtual Box.
+Unmount the Guest Additions ISO in the VM **and** Virtual Box.
 
 ### 1.1 Unmounting Guest Additions in the VM:
 
-Open the File Manager in your Xubuntu installation by clicking the Menu button ![Xubuntu Menu Button](./images/xubuntu-home-small.png) in the top-left corner of the Xubuntu VM, then selecting File Manager.
+Open the File Manager in your Xubuntu OS (Operating System) by clicking the Menu button ![Xubuntu Menu Button](./images/xubuntu-home-small.png) in the top-left corner of the Xubuntu VM, then selecting File Manager.
 
 [[guest-additions-menu-and-fm.png|alt="Menu and File Manager"]]
+_Opening File Manager_
 
 Check under `Devices` on the left-hand side of the File Manager for a name similar to `VBox_GAs_6.0.14` and click the `Eject` button.
 
@@ -22,11 +23,11 @@ Check under `Devices` on the left-hand side of the File Manager for a name simil
 
 Shutdown the VM then open Virtual Box.
 
-Look under Storage and click the filename that appears next to `IDE Secondary Master`. A pop-up window will appear where you should then select `Remove disk from Virtual Drive`.
+Look under Storage and click the filename that appears next to `IDE Secondary Master` which will make a pop-up window appear. Select `Remove disk from Virtual Drive` from this pop-up window.
 
 [[guest-additions-vb-unmount.png|alt="Eject ISO in Virtual Box"]]
 
-Once you have unmounted the ISO, it should state `[Optical Drive]: Empty` instead of showing a file name as seen below.
+Once you have unmounted the ISO, it should state `[Optical Drive]: Empty` instead of showing a filename.
 
 [[guest-additions-vb-unmounted.png|alt="Eject ISO in Virtual Box"]]
 
@@ -58,7 +59,7 @@ The Terminal will then look as follows when opened:
 
 ## 4. Run the following commands before installing Guest Additions:
 
-In the Terminal that has opened, run these commands one at a time:
+In the Terminal that has opened, run these commands one at a time, ensure that they are spelt exactly the same as written:
 
 **NOTE:** You will most likely be prompted for your password when running these commands. It may not appear that the Terminal is accepting any input when typing in your password. This is a security precaution of linux. Please continue to type in your password and press `Enter` when done.
 
@@ -70,7 +71,7 @@ In the Terminal that has opened, run these commands one at a time:
 
 ## 5. Run the Guest Additions installation command:
 
-Once the commands above have finished, please run the following command in the Terminal that you previously opened. This will install Guest Additions to your Xubuntu OS (Operating System):
+Once the commands above have finished, please run the following command in the Terminal that you previously opened. This will install Guest Additions to your Xubuntu OS:
 
 `sudo sh VBoxLinuxAdditions.run`
 
@@ -78,11 +79,11 @@ Your Terminal will look similar to the image below once it begins installing.
 
 [[guest-additions-vm-gas-installing.png|alt="Guest Additions installing"]]
 
-## 5. Turn on Shared Clipboard between the Host and your VM:
+## 5. Turn on Shared Clipboard between the Host OS and your VM:
 
-Once Guest Additions has finished installing, you can turn on Copy Pasting between your Host and the VM.
+Once Guest Additions has finished installing, you can turn on Copy Pasting between your Host OS and the VM.
 
-Select `Devices` from the Virtual Box title bar of your VM, navigate into `Shared Clipboard` and then select `Bidirectional`.
+Select `Devices` from the Virtual Box title bar of your VM, navigate into `Shared Clipboard` and then select `Bidirectional` so that it becomes selected.
 
 [[guest-additions-vm-shared-clipboard.png|alt="Enabling Shared Clipboard"]]
 
