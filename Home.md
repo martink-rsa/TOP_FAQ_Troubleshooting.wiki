@@ -16,7 +16,7 @@ Welcome to the Odin Project's Curriculum wiki!
 
 ## Guides
 
-[[Contributing to Curriculum Guide|Contributing-Guide]]:
+[[Contributing to Curriculum Guide|Contributing-Guide]]
 
 [[Contributing to Wiki Guide|Contributing-to-Wiki]]
 
