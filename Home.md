@@ -1,6 +1,6 @@
-# Unofficial test bed for the development of the TOP Wiki section.
+Welcome to the Odin Project's Curriculum wiki!
 
-Feel free to add any improvements before the TOP Wiki content is added, after which changes will need to be made there.
+# FAQ/Troubleshooting
 
 ## 1. Web Development 101:
 
@@ -13,3 +13,13 @@ Feel free to add any improvements before the TOP Wiki content is added, after wh
 `sudo /media/$USER/VBox*/VBoxLinux*.run: command not found`
 
 `sudo /media/$USER/VBox*/VBoxLinux*.run: No such file or directory`
+
+# Guides
+
+[[Contributing to Curriculum Guide|Contributing-Guide]]:
+
+[[Contributing to Wiki Guide|Contributing-to-Wiki]]
+
+# Code of Conduct
+
+We abide by our [code of conduct](https://github.com/TheOdinProject/theodinproject/tree/master/doc/master/code_of_conduct.md)

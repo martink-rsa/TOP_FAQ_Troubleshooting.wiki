@@ -1,10 +1,10 @@
-## Error:
+# Error:
 
 [[ls-command-not-found-terminal.png]]
 
 `ls: command not found`
 
-## Fix:
+# Fix:
 
 You are using the incorrect letters when typing out `ls`.
 
