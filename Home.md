@@ -22,7 +22,7 @@ Feel free to add any improvements before the TOP Wiki content is added, after wh
   <li>Top level page</li>
     Error: <code>sudo /media/$USER/VBox*/VBoxLinux*.run: command not found</code>
     Error: <code>sudo /media/$USER/VBox*/VBoxLinux*.run: No such file or directory</code>
-</ul>
+</ol>
 
 ## Web Development 101:
 
@@ -34,7 +34,7 @@ Feel free to add any improvements before the TOP Wiki content is added, after wh
     Error: <code>sudo /media/$USER/VBox*/VBoxLinux*.run: command not found</code>
     Error: <code>sudo /media/$USER/VBox*/VBoxLinux*.run: No such file or directory</code>
   </li>
-</ul>
+</ol>
 
 <ol>
   <li>Top level page
