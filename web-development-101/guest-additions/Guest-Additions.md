@@ -1,3 +1,13 @@
+## Errors:
+
+`sudo /media/$USER/VBox*/VBoxLinux*.run: command not found`
+
+`sudo /media/$USER/VBox*/VBoxLinux*.run: No such file or directory`
+
+---
+
+# Fix:
+
 Please ensure that you follow all of the steps.
 
 ![Dialog Warning s](./images/Dialog-Warning-s.png) **CAUTION!** It may appear that your terminal has become frozen/stalled when running one or more of the following commands in this guide. Do **NOT** close the Terminal or reboot your computer/VM while these commands are running. Please allow them to finish. Stopping these installation procedures while they are taking place can result in the virtual disk of your VM becoming corrupted which will lead to the VM no longer working and/or booting up.
