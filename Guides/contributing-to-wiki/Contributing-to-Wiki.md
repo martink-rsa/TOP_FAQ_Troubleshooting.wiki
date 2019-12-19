@@ -101,7 +101,7 @@ Add your image to the Wiki folder, then you can link to it using the typical mar
 
 `![New image](./new-image.png)`
 
-`![Xubuntu Menu Button](./images/xubuntu-home-small.png)`
+`![Xubuntu Menu Button](./images/Xubuntu-Logo-s.png)`
 
 ## Adding Tables:
 
@@ -109,16 +109,28 @@ Github has already prepared a thorough guide on tables that can be found here: [
 
 ## Reusable images:
 
-Reusable images are images intended to be reused across multiple pages and are located in the `/images/` directory. Examples of these types of images would be application icons, such as the Home button for Xubuntu. The following is a list of the images available:
+Reusable images are images intended to be reused across multiple pages and are located in the `/images/` directory. Examples of these types of images would be application icons, such as the Home button for Xubuntu. The images follow a small (16px), medium (32px) and large (64px) format:
 
 | Image                                                             | Filename                                                            |
 | ----------------------------------------------------------------- | ------------------------------------------------------------------- |
-| ![Utilities File Manager S](./images/Utilities-FileManager-s.png) | `![Utilities File Manager S](./images/Utilities-FileManager-s.png)` |
-| ![Utilities File Manager M](./images/Utilities-FileManager-m.png) | `![Utilities File Manager M](./images/Utilities-FileManager-m.png)` |
-| ![Utilities File Manager L](./images/Utilities-FileManager-l.png) | `![Utilities File Manager L](./images/Utilities-FileManager-l.png)` |
-| ![Utilities Terminal S](./images/Utilities-Terminal-s.png)        | `![Utilities Terminal S](./images/Utilities-Terminal-s.png)`        |
-| ![Utilities Terminal M](./images/Utilities-Terminal-m.png)        | `![Utilities Terminal M](./images/Utilities-Terminal-m.png)`        |
-| ![Utilities Terminal L](./images/Utilities-Terminal-l.png)        | `![Utilities Terminal L](./images/Utilities-Terminal-l.png)`        |
-| ![Xubuntu Logo S](./images/Xubuntu-Logo-s.png)                    | `![Xubuntu Logo S](./images/Xubuntu-Logo-s.png)`                    |
-| ![Xubuntu Logo M](./images/Xubuntu-Logo-m.png)                    | `![Xubuntu Logo M](./images/Xubuntu-Logo-m.png)`                    |
-| ![Xubuntu Logo L](./images/Xubuntu-Logo-l.png)                    | `![Xubuntu Logo L](./images/Xubuntu-Logo-l.png)`                    |
+| ![Dialog Error s](./images/Dialog-Error-s.png)                    | `![Dialog Error s](./images/Dialog-Error-s.png)`                    |
+| ![Dialog Error m](./images/Dialog-Error-m.png)                    | `![Dialog Error m](./images/Dialog-Error-m.png)`                    |
+| ![Dialog Error l](./images/Dialog-Error-l.png)                    | `![Dialog Error l](./images/Dialog-Error-l.png)`                    |
+| ![Dialog Info s](./images/Dialog-Info-s.png)                      | `![Dialog Info s](./images/Dialog-Info-s.png)`                      |
+| ![Dialog Info m](./images/Dialog-Info-m.png)                      | `![Dialog Info m](./images/Dialog-Info-m.png)`                      |
+| ![Dialog Info l](./images/Dialog-Info-l.png)                      | `![Dialog Info l](./images/Dialog-Info-l.png)`                      |
+| ![Dialog Warning s](./images/Dialog-Warning-s.png)                | `![Dialog Warning s](./images/Dialog-Warning-s.png)`                |
+| ![Dialog Warning m](./images/Dialog-Warning-m.png)                | `![Dialog Warning m](./images/Dialog-Warning-m.png)`                |
+| ![Dialog Warning l](./images/Dialog-Warning-l.png)                | `![Dialog Warning l](./images/Dialog-Warning-l.png)`                |
+| ![TOP Logo s](./images/TOP-Logo-s.png)                            | `![TOP Logo s](./images/TOP-Logo-s.png)`                            |
+| ![TOP Logo m](./images/TOP-Logo-m.png)                            | `![TOP Logo m](./images/TOP-Logo-m.png)`                            |
+| ![TOP Logo l](./images/TOP-Logo-l.png)                            | `![TOP Logo l](./images/TOP-Logo-l.png)`                            |
+| ![Utilities File Manager s](./images/Utilities-FileManager-s.png) | `![Utilities File Manager s](./images/Utilities-FileManager-s.png)` |
+| ![Utilities File Manager m](./images/Utilities-FileManager-m.png) | `![Utilities File Manager m](./images/Utilities-FileManager-m.png)` |
+| ![Utilities File Manager l](./images/Utilities-FileManager-l.png) | `![Utilities File Manager l](./images/Utilities-FileManager-l.png)` |
+| ![Utilities Terminal s](./images/Utilities-Terminal-s.png)        | `![Utilities Terminal s](./images/Utilities-Terminal-s.png)`        |
+| ![Utilities Terminal m](./images/Utilities-Terminal-m.png)        | `![Utilities Terminal m](./images/Utilities-Terminal-m.png)`        |
+| ![Utilities Terminal l](./images/Utilities-Terminal-l.png)        | `![Utilities Terminal l](./images/Utilities-Terminal-l.png)`        |
+| ![Xubuntu Logo s](./images/Xubuntu-Logo-s.png)                    | `![Xubuntu Logo s](./images/Xubuntu-Logo-s.png)`                    |
+| ![Xubuntu Logo m](./images/Xubuntu-Logo-m.png)                    | `![Xubuntu Logo m](./images/Xubuntu-Logo-m.png)`                    |
+| ![Xubuntu Logo l](./images/Xubuntu-Logo-l.png)                    | `![Xubuntu Logo l](./images/Xubuntu-Logo-l.png)`                    |
