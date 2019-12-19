@@ -83,19 +83,9 @@ Include the number if the title is a numbered item:
 
 ## Adding an Image:
 
-**Markdown format:**
-
-Add your image to the Wiki folder, then you can link to it using the markdown format e.g.
-
-`![New Image](new-image.png)`
-
-or
-
-`![New image](./new-image.png)`
-
 **MediaWiki format:**
 
-Add your image to the Wiki folder, then you can link it within double square brackets:
+Add your image to the Wiki folder, then you can link it within double square brackets. You will not need to include the path to the file if it is in the same directory as the Wiki page:
 
 `[[new-image.png]]`
 
@@ -103,14 +93,24 @@ The `alt` code is added by appending `|alt=` to the end of the filename e.g.
 
 `[[new-image.png|alt=New Image]]`
 
-**Linking to an image from /images/**
+**Markdown format:**
 
-Use a relative path from the room of the Wiki:
+Add your image to the Wiki folder, then you can link to it using the typical markdown format. You will need to link to the path of the file when using the Markdown format:
+
+`![New Image](new-image.png)`
+
+`![New image](./new-image.png)`
 
 `![Xubuntu Menu Button](./images/xubuntu-home-small.png)`
-
-![Xubuntu Menu Button](./images/xubuntu-home-small.png)
 
 ## Adding Tables:
 
 Github has already prepared a thorough guide on tables that can be found here: [Organizing information with tables](https://help.github.com/en/github/writing-on-github/organizing-information-with-tables)
+
+## Reusable images:
+
+Reusable images are images intended to be reused across multiple pages and are located in the `/images/` directory. Examples of these types of images would be application icons, such as the Home button for Xubuntu. The following is a list of the images available:
+
+| Image                                                   | Filename                                                  |
+| ------------------------------------------------------- | --------------------------------------------------------- |
+| ![Xubuntu Menu Button](./images/xubuntu-home-small.png) | `![Xubuntu Menu Button](./images/xubuntu-home-small.png)` |
