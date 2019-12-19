@@ -111,6 +111,8 @@ Github has already prepared a thorough guide on tables that can be found here: [
 
 Reusable images are images intended to be reused across multiple pages and are located in the `/images/` directory. Examples of these types of images would be application icons, such as the Home button for Xubuntu. The following is a list of the images available:
 
-| Image                                                   | Filename                                                  |
-| ------------------------------------------------------- | --------------------------------------------------------- |
-| ![Xubuntu Menu Button](./images/xubuntu-home-small.png) | `![Xubuntu Menu Button](./images/xubuntu-home-small.png)` |
+| Image                                                 | Filename                                                |
+| ----------------------------------------------------- | ------------------------------------------------------- |
+| ![Xubuntu Menu Button S](./images/Xubuntu-logo-s.png) | `![Xubuntu Menu Button S](./images/Xubuntu-logo-s.png)` |
+| ![Xubuntu Menu Button M](./images/Xubuntu-logo-m.png) | `![Xubuntu Menu Button M](./images/Xubuntu-logo-m.png)` |
+| ![Xubuntu Menu Button L](./images/Xubuntu-logo-l.png) | `![Xubuntu Menu Button L](./images/Xubuntu-logo-l.png)` |
