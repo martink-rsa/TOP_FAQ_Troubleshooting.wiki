@@ -1,10 +1,8 @@
-## Errors:
+# Errors:
 
 `sudo /media/$USER/VBox*/VBoxLinux*.run: command not found`
 
 `sudo /media/$USER/VBox*/VBoxLinux*.run: No such file or directory`
-
----
 
 # Fix:
 

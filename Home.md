@@ -1,15 +1,18 @@
-# Welcome to the unofficial TOP FAQ and Troubleshooting guide.
+# Unofficial test bed for the development of the TOP Wiki section.
 
-Disclaimer: Please note that this is an unofficial FAQ and Troubleshooting guide at this stage, and I am not affiliated with TOP.
+Feel free to add any improvements before the TOP Wiki content is added, after which changes will need to be made there.
 
-Many of the help requests from the TOP students are reoccurring issues. This FAQ/Troubleshooting guide aims to solve these help requests.
+## 1. Web Development 101:
 
-[[Link Text|nameofwikipage]]
+1.1 [[`ls` Command not found|ls-Command-not-found]]
 
-Running the Guest Additions installation:
-sudo /media/$USER/VBox*/VBoxLinux*.run: command not found
-or
-sudo /media/$USER/VBox*/VBoxLinux*.run: No such file or directory
+`ls: command not found`
+
+1.2 [[Guest Additions installation|Guest-Additions]]:
+
+`sudo /media/$USER/VBox*/VBoxLinux*.run: command not found`
+
+`sudo /media/$USER/VBox*/VBoxLinux*.run: No such file or directory`
 
 <ul>
   <li>Top level page
