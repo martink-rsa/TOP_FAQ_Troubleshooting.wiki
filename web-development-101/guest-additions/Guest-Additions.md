@@ -16,7 +16,7 @@ Check under `Devices` on the left-hand side of the File Manager for a device nam
 
 [[guest-additions-iso-fm-eject.png|alt="Eject ISO in File Manager"]]
 
-**Note:** Do not be concerned if you do not find the Guest Additions ISO mounted in the File Manager. Please continue with the rest of the steps.
+![Dialog Info s](./images/Dialog-Info-s.png) **Note:** Do not be concerned if you do not find the Guest Additions ISO mounted in the File Manager. Please continue with the rest of the steps.
 
 ### 1.2 Unmounting Guest Additions in the VM:
 
@@ -30,7 +30,7 @@ Once you have unmounted the ISO, it should state `[Optical Drive]: Empty` instea
 
 [[guest-additions-vb-unmounted.png|alt="Eject ISO in Virtual Box"]]
 
-**Note:** Do not be concerned if you do not find see the Guest Additions ISO mounted in Virtual Box. Please continue with the rest of the steps.
+![Dialog Info s](./images/Dialog-Info-s.png) **Note:** Do not be concerned if you do not find see the Guest Additions ISO mounted in Virtual Box. Please continue with the rest of the steps.
 
 ## 2. Mount Guest Additions from the Virtual Box VM Title Bar:
 
@@ -46,7 +46,7 @@ A folder should open automatically showing the files of the Guest Additions ISO.
 
 [[guest-additions-vm-gas-folder.png|alt="Guest Additions ISO Folder"]]
 
-**NOTE:** If a folder did not automatically open to the Guest Additions ISO folder, navigate to it using the File Manager.
+![Dialog Info s](./images/Dialog-Info-s.png) **NOTE:** If a folder did not automatically open to the Guest Additions ISO folder, navigate to it using the File Manager.
 
 Right-click on an empty space in this folder to bring up a context menu, and then select `Open Terminal Here`.
 
@@ -60,7 +60,7 @@ The Terminal will then look as follows when opened:
 
 In the Terminal that has opened, run these commands one at a time, ensure that they are spelt exactly the same as written:
 
-**NOTE:** You will most likely be prompted for your password when running these commands. It may not appear that the Terminal is accepting any input when typing in your password. This is a security precaution of linux. Please continue to type in your password and press `Enter` when done.
+![Dialog Info s](./images/Dialog-Info-s.png) **NOTE:** You will most likely be prompted for your password when running these commands. It may not appear that the Terminal is accepting any input when typing in your password. This is a security precaution of linux. Please continue to type in your password and press `Enter` when done.
 
 `sudo apt update`
 
