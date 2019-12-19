@@ -4,7 +4,7 @@ Feel free to add any improvements before the TOP Wiki content is added, after wh
 
 ## 1. Web Development 101:
 
-1.1 [[`ls` Command not found|ls-Command-not-found]]
+1.1 [[ls Command not found|ls-Command-not-found]]
 
 `ls: command not found`
 
